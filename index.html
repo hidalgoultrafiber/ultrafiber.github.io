@@ -13,94 +13,49 @@
       --brand: #1565C0; --brand-light: #1E88E5; --brand-dark: #0D47A1;
       --bg: #F4F6FA; --surface: #FFFFFF; --surface2: #EAF0FB;
       --text: #1A2340; --muted: #5C6E8A; --border: rgba(21,101,192,0.12);
-      --nav-bg: #0D2350; --accent: #82CFFF;
+      --nav-bg: #0D2350; --accent: #82CFFF; --wa: #25D366;
     }
     body { font-family: 'Barlow', sans-serif; background: var(--bg); color: var(--text); }
     html { scroll-behavior: smooth; }
 
-    /* NAV */
-    nav {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 0.85rem 2rem; background: var(--nav-bg);
-      position: sticky; top: 0; z-index: 100;
-    }
+    nav { display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 2rem; background: var(--nav-bg); position: sticky; top: 0; z-index: 100; }
     .logo-img { height: 52px; width: auto; display: block; }
     .nav-links { display: flex; gap: 1.5rem; }
     .nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; }
     .nav-links a:hover { color: #fff; }
-    .btn-nav {
-      background: var(--brand-light); color: #fff; border: none; padding: 9px 20px;
-      border-radius: 6px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 14px; cursor: pointer;
-    }
+    .btn-nav { background: var(--brand-light); color: #fff; border: none; padding: 9px 20px; border-radius: 6px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 14px; cursor: pointer; }
     .btn-nav:hover { background: var(--brand); }
 
-    /* HERO */
-    .hero {
-      padding: 4rem 2rem 3rem; text-align: center;
-      background: linear-gradient(160deg, #0D2350 60%, #1565C0 100%);
-      color: #fff; border-bottom: 4px solid var(--brand-light);
-    }
-    .badge {
-      display: inline-block; background: rgba(255,255,255,0.12); color: #fff;
-      border: 1px solid rgba(255,255,255,0.25); padding: 4px 16px;
-      border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 1.2rem;
-    }
-    .hero h1 {
-      font-family: 'Barlow Condensed', sans-serif; font-size: clamp(42px, 7vw, 72px);
-      font-weight: 900; line-height: 1.0; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 1rem;
-    }
+    .hero { padding: 4rem 2rem 3rem; text-align: center; background: linear-gradient(160deg, #0D2350 60%, #1565C0 100%); color: #fff; border-bottom: 4px solid var(--brand-light); }
+    .badge { display: inline-block; background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.25); padding: 4px 16px; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 1.2rem; }
+    .hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(42px, 7vw, 72px); font-weight: 900; line-height: 1.0; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 1rem; }
     .hero h1 .highlight { color: var(--accent); }
     .hero p { font-size: 17px; color: rgba(255,255,255,0.8); max-width: 500px; margin: 0 auto 2rem; line-height: 1.7; }
     .hero-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-    .btn-primary {
-      background: #fff; color: var(--brand-dark); border: none; padding: 13px 28px;
-      border-radius: 8px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer;
-    }
+    .btn-primary { background: #fff; color: var(--brand-dark); border: none; padding: 13px 28px; border-radius: 8px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; }
     .btn-primary:hover { background: #E3F0FF; }
-    .btn-secondary {
-      background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.4);
-      padding: 13px 28px; border-radius: 8px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer;
-    }
+    .btn-secondary { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.4); padding: 13px 28px; border-radius: 8px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
     .btn-secondary:hover { background: rgba(255,255,255,0.1); }
-    .stats {
-      display: flex; justify-content: center; gap: 2.5rem; flex-wrap: wrap;
-      margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15);
-    }
+
+    .stats { display: flex; justify-content: center; gap: 2.5rem; flex-wrap: wrap; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.15); }
     .stat-item { text-align: center; }
     .stat-num { font-family: 'Barlow Condensed', sans-serif; font-size: 38px; font-weight: 900; color: var(--accent); }
     .stat-label { font-size: 12px; color: rgba(255,255,255,0.65); margin-top: 2px; }
 
-    /* SECTIONS */
     .section-wrap { padding: 3.5rem 2rem; max-width: 960px; margin: 0 auto; }
-    .section-title {
-      font-family: 'Barlow Condensed', sans-serif; font-size: 32px; font-weight: 900;
-      text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.3rem; color: var(--brand-dark);
-    }
+    .section-title { font-family: 'Barlow Condensed', sans-serif; font-size: 32px; font-weight: 900; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.3rem; color: var(--brand-dark); }
     .section-sub { color: var(--muted); font-size: 15px; margin-bottom: 2rem; }
     .divider { border: none; border-top: 1px solid var(--border); margin: 0; }
 
-    /* TABS */
     .tab-btns { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
-    .tab-btn {
-      padding: 9px 22px; border-radius: 8px; font-family: 'Barlow', sans-serif;
-      font-weight: 500; font-size: 15px; cursor: pointer; border: 1.5px solid var(--border);
-      background: var(--surface); color: var(--muted); transition: all 0.2s;
-    }
+    .tab-btn { padding: 9px 22px; border-radius: 8px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; border: 1.5px solid var(--border); background: var(--surface); color: var(--muted); transition: all 0.2s; }
     .tab-btn.active { background: var(--brand); color: #fff; border-color: var(--brand); }
     .plans-group { display: none; }
     .plans-group.active { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
 
-    /* PLAN CARDS */
-    .plan-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 12px; padding: 1.4rem; text-align: center;
-    }
+    .plan-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.4rem; text-align: center; }
     .plan-card.featured { border: 2px solid var(--brand); background: var(--surface2); }
-    .plan-badge {
-      display: inline-block; background: var(--brand); color: #fff;
-      font-size: 11px; font-weight: 500; padding: 3px 10px;
-      border-radius: 20px; margin-bottom: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px;
-    }
+    .plan-badge { display: inline-block; background: var(--brand); color: #fff; font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 20px; margin-bottom: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; }
     .plan-name { font-size: 15px; color: var(--muted); margin-bottom: 0.4rem; font-weight: 500; }
     .plan-price { font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 900; color: var(--brand-dark); line-height: 1; }
     .plan-price span { font-size: 16px; color: var(--muted); font-family: 'Barlow', sans-serif; }
@@ -108,14 +63,9 @@
     .plan-features { list-style: none; text-align: left; margin-bottom: 1rem; }
     .plan-features li { font-size: 13px; color: var(--muted); padding: 4px 0; border-bottom: 1px solid var(--border); }
     .plan-features li:before { content: "✓ "; color: var(--brand-light); font-weight: 700; }
-    .btn-plan {
-      width: 100%; padding: 9px; border-radius: 8px; font-family: 'Barlow', sans-serif;
-      font-weight: 500; font-size: 14px; cursor: pointer; border: 1.5px solid var(--brand);
-      background: transparent; color: var(--brand); transition: all 0.2s;
-    }
+    .btn-plan { width: 100%; padding: 9px; border-radius: 8px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 14px; cursor: pointer; border: 1.5px solid var(--brand); background: transparent; color: var(--brand); transition: all 0.2s; }
     .btn-plan:hover, .plan-card.featured .btn-plan { background: var(--brand); color: #fff; }
 
-    /* CONTRATOS */
     .contratos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
     .contrato-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
     .contrato-card.featured { border: 2px solid var(--brand); background: var(--surface2); }
@@ -123,11 +73,7 @@
     .contrato-price { font-family: 'Barlow Condensed', sans-serif; font-size: 40px; font-weight: 900; color: var(--brand-dark); line-height: 1; margin-bottom: 0.3rem; }
     .contrato-price span { font-size: 15px; color: var(--muted); font-family: 'Barlow', sans-serif; }
     .contrato-desc { font-size: 13px; color: var(--muted); margin-bottom: 1rem; }
-    .contrato-btn {
-      width: 100%; padding: 9px; border-radius: 8px; font-family: 'Barlow', sans-serif;
-      font-weight: 500; font-size: 14px; cursor: pointer; border: 1.5px solid var(--brand);
-      background: transparent; color: var(--brand); transition: all 0.2s;
-    }
+    .contrato-btn { width: 100%; padding: 9px; border-radius: 8px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 14px; cursor: pointer; border: 1.5px solid var(--brand); background: transparent; color: var(--brand); transition: all 0.2s; }
     .contrato-btn:hover, .contrato-card.featured .contrato-btn { background: var(--brand); color: #fff; }
 
     .req-box { background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 1.4rem 1.6rem; }
@@ -137,7 +83,6 @@
     .req-list li:last-child { border-bottom: none; }
     .req-list li:before { content: "📄"; font-size: 14px; }
 
-    /* CONTACT */
     .contact-outer { padding: 0 2rem 4rem; }
     .contact-section { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 2.5rem; max-width: 960px; margin: 0 auto; }
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
@@ -152,22 +97,20 @@
     .horario-table tr td:first-child { color: var(--text); font-weight: 500; padding-right: 10px; white-space: nowrap; }
     .horario-table tr.cerrado td { color: #d32f2f; }
 
+    .btn-wa { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 13px; background: var(--wa); color: #fff; border: none; border-radius: 8px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; text-decoration: none; transition: background 0.2s; margin-bottom: 0.8rem; }
+    .btn-wa:hover { background: #1daf55; }
+
+    .wa-float { position: fixed; bottom: 24px; right: 24px; z-index: 999; background: var(--wa); color: #fff; border-radius: 50px; display: flex; align-items: center; gap: 10px; padding: 13px 20px; box-shadow: 0 4px 20px rgba(37,211,102,0.4); text-decoration: none; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 15px; transition: all 0.2s; animation: pulse-wa 2.5s infinite; }
+    .wa-float:hover { background: #1daf55; transform: scale(1.05); }
+    @keyframes pulse-wa { 0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); } 50% { box-shadow: 0 4px 30px rgba(37,211,102,0.7); } }
+
     .form-group { margin-bottom: 1rem; }
     .form-group label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 5px; }
-    .form-group input, .form-group textarea, .form-group select {
-      width: 100%; background: var(--bg); border: 1px solid var(--border);
-      border-radius: 8px; padding: 10px 14px; font-family: 'Barlow', sans-serif;
-      font-size: 14px; color: var(--text); outline: none; transition: border-color 0.2s;
-    }
+    .form-group input, .form-group textarea, .form-group select { width: 100%; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; font-family: 'Barlow', sans-serif; font-size: 14px; color: var(--text); outline: none; transition: border-color 0.2s; }
     .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--brand-light); }
     .form-group textarea { height: 80px; resize: vertical; }
-    .btn-submit {
-      width: 100%; padding: 12px; background: var(--brand); color: #fff;
-      border: none; border-radius: 8px; font-family: 'Barlow', sans-serif;
-      font-weight: 500; font-size: 15px; cursor: pointer;
-    }
+    .btn-submit { width: 100%; padding: 12px; background: var(--brand); color: #fff; border: none; border-radius: 8px; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; }
     .btn-submit:hover { background: var(--brand-dark); }
-    .form-success { display: none; text-align: center; padding: 1rem; color: var(--brand); font-size: 15px; font-weight: 500; }
 
     footer { text-align: center; padding: 1.8rem; background: var(--nav-bg); color: rgba(255,255,255,0.55); font-size: 13px; }
     footer strong { color: #fff; }
@@ -177,10 +120,18 @@
       .nav-links { display: none; }
       .plans-group.active { grid-template-columns: 1fr; }
       .contratos-grid { grid-template-columns: 1fr; }
+      .wa-float span { display: none; }
+      .wa-float { padding: 14px; border-radius: 50%; }
     }
   </style>
 </head>
 <body>
+
+<!-- BOTÓN FLOTANTE WHATSAPP -->
+<a class="wa-float" href="https://wa.me/528119901902?text=Hola!%20Me%20interesa%20contratar%20un%20plan%20de%20ULTRAFIBER%20🚀" target="_blank">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span>WhatsApp</span>
+</a>
 
 <nav>
   <img class="logo-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMjI3IiB6b29tQW5kUGFuPSJtYWduaWZ5IiB2aWV3Qm94PSIwIDAgMTcwLjI1IDIyNi40OTk5OTIiIGhlaWdodD0iMzAyIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBtZWV0IiB2ZXJzaW9uPSIxLjAiPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxNzAuMjUiIGhlaWdodD0iMjI2LjUiIGZpbGw9IiMwRDIzNTAiIHJ4PSIxOCIvPjx0ZXh0IHg9Ijg1IiB5PSIxMjgiIGZvbnQtZmFtaWx5PSJBcmlhbCBCbGFjayxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iOTAwIiBmb250LXNpemU9IjI2IiBmaWxsPSIjRkZGRkZGIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMiI+VUxUUkE8L3RleHQ+PHRleHQgeD0iODUiIHk9IjE2MCIgZm9udC1mYW1pbHk9IkFyaWFsIEJsYWNrLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMjYiIGZpbGw9IiMxRTg4RTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSIyIj5GSUJFUjwvdGV4dD48L3N2Zz4=" alt="ULTRAFIBER">
@@ -199,11 +150,14 @@
   <p>Internet de fibra óptica y televisión de alta calidad para tu hogar o negocio. Velocidad real, sin interrupciones.</p>
   <div class="hero-btns">
     <button class="btn-primary" onclick="document.getElementById('planes').scrollIntoView({behavior:'smooth'})">Ver planes</button>
-    <button class="btn-secondary" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Hablar con un asesor</button>
+    <a class="btn-secondary" href="https://wa.me/528119901902?text=Hola!%20Quiero%20informaci%C3%B3n%20sobre%20los%20planes%20de%20ULTRAFIBER" target="_blank">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Contactar por WhatsApp
+    </a>
   </div>
   <div class="stats">
-    <div class="stat-item"><div class="stat-num">99%</div><div class="stat-label">Disponibilidad garantizada</div></div>
-    <div class="stat-item"><div class="stat-num">24/7</div><div class="stat-label">Soporte técnico</div></div>
+    <div class="stat-item"><div class="stat-num">+100</div><div class="stat-label">Canales en HD</div></div>
+    <div class="stat-item"><div class="stat-num">⚡</div><div class="stat-label">Soporte técnico disponible</div></div>
     <div class="stat-item"><div class="stat-num">500+</div><div class="stat-label">Clientes satisfechos</div></div>
   </div>
 </div>
@@ -227,9 +181,9 @@
         <li>Televisión en HD</li>
         <li>Internet fibra óptica</li>
         <li>Instalación incluida</li>
-        <li>Soporte técnico</li>
+        <li>Soporte técnico disponible</li>
       </ul>
-      <button class="btn-plan" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contratar</button>
+      <button class="btn-plan" onclick="openWA('Fiber TV+20Mbps $499')">Contratar</button>
     </div>
     <div class="plan-card featured">
       <div class="plan-badge">Más popular</div>
@@ -240,9 +194,9 @@
         <li>Televisión en HD</li>
         <li>Internet fibra óptica</li>
         <li>Instalación incluida</li>
-        <li>Soporte 24/7</li>
+        <li>Soporte técnico disponible</li>
       </ul>
-      <button class="btn-plan" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contratar</button>
+      <button class="btn-plan" onclick="openWA('Fiber+ TV+50Mbps $599')">Contratar</button>
     </div>
     <div class="plan-card">
       <div class="plan-name">UltraFiber</div>
@@ -252,9 +206,9 @@
         <li>Televisión en HD completa</li>
         <li>Internet fibra óptica</li>
         <li>Instalación incluida</li>
-        <li>Soporte 24/7 prioritario</li>
+        <li>Soporte técnico disponible</li>
       </ul>
-      <button class="btn-plan" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contratar</button>
+      <button class="btn-plan" onclick="openWA('UltraFiber TV+100Mbps $649')">Contratar</button>
     </div>
   </div>
 
@@ -266,9 +220,9 @@
       <ul class="plan-features">
         <li>Internet fibra óptica</li>
         <li>Instalación incluida</li>
-        <li>Soporte técnico</li>
+        <li>Soporte técnico disponible</li>
       </ul>
-      <button class="btn-plan" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contratar</button>
+      <button class="btn-plan" onclick="openWA('Básico 20Mbps $349')">Contratar</button>
     </div>
     <div class="plan-card featured">
       <div class="plan-badge">Más popular</div>
@@ -278,10 +232,10 @@
       <ul class="plan-features">
         <li>Internet fibra óptica</li>
         <li>Instalación incluida</li>
-        <li>Soporte 24/7</li>
+        <li>Soporte técnico disponible</li>
         <li>Mayor velocidad</li>
       </ul>
-      <button class="btn-plan" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contratar</button>
+      <button class="btn-plan" onclick="openWA('Básico+ 50Mbps $449')">Contratar</button>
     </div>
     <div class="plan-card">
       <div class="plan-name">Ultra</div>
@@ -290,10 +244,10 @@
       <ul class="plan-features">
         <li>Internet fibra óptica</li>
         <li>Instalación incluida</li>
-        <li>Soporte 24/7 prioritario</li>
+        <li>Soporte técnico disponible</li>
         <li>Máxima velocidad</li>
       </ul>
-      <button class="btn-plan" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contratar</button>
+      <button class="btn-plan" onclick="openWA('Ultra 100Mbps $549')">Contratar</button>
     </div>
   </div>
 </div>
@@ -308,14 +262,14 @@
       <div class="contrato-tipo">Pago de contado</div>
       <div class="contrato-price">$1,000<span> único</span></div>
       <div class="contrato-desc">Pago único al momento de la instalación. Sin pagos adicionales de activación.</div>
-      <button class="contrato-btn" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contratar</button>
+      <button class="contrato-btn" onclick="openWA('contrato de contado')">Contratar</button>
     </div>
     <div class="contrato-card featured">
       <div class="plan-badge">Más accesible</div>
       <div class="contrato-tipo">Pago a 6 meses</div>
       <div class="contrato-price">$1,200<span> total</span></div>
       <div class="contrato-desc">Divide el costo de contrato en cómodas mensualidades para empezar más rápido.</div>
-      <button class="contrato-btn" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contratar</button>
+      <button class="contrato-btn" onclick="openWA('contrato a 6 meses')">Contratar</button>
     </div>
   </div>
   <div class="req-box">
@@ -337,10 +291,14 @@
     <div class="contact-grid">
       <div class="contact-info">
         <h3>Contáctanos</h3>
-        <p>¿Listo para contratar o tienes preguntas? Llámanos o escríbenos por WhatsApp.</p>
+        <p>¿Listo para contratar o tienes preguntas? Escríbenos directo por WhatsApp y te atendemos al instante.</p>
+        <a class="btn-wa" href="https://wa.me/528119901902?text=Hola!%20Me%20interesa%20contratar%20un%20plan%20de%20ULTRAFIBER%20🚀" target="_blank">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Escribir por WhatsApp – 811 990 1902
+        </a>
         <div class="contact-detail">
           <div class="detail-icon">📞</div>
-          <div class="detail-text"><strong>Teléfono / WhatsApp</strong>811 990 1902</div>
+          <div class="detail-text"><strong>Teléfono</strong>811 990 1902</div>
         </div>
         <div class="contact-detail">
           <div class="detail-icon">📍</div>
@@ -369,7 +327,7 @@
         </div>
         <div class="form-group">
           <label>Teléfono / WhatsApp</label>
-          <input type="text" id="fphone" placeholder="Ej. 488 123 4567">
+          <input type="text" id="fphone" placeholder="Ej. 811 990 1902">
         </div>
         <div class="form-group">
           <label>Plan de interés</label>
@@ -390,10 +348,10 @@
         </div>
         <div class="form-group">
           <label>Mensaje (opcional)</label>
-          <textarea id="fmsg" placeholder="¿En qué colonia vives? ¿Alguna pregunta sobre contratos?"></textarea>
+          <textarea id="fmsg" placeholder="¿En qué colonia vives? ¿Alguna pregunta?"></textarea>
         </div>
-        <button class="btn-submit" onclick="submitForm()">Enviar solicitud</button>
-        <div class="form-success" id="form-success">¡Gracias! Te contactaremos muy pronto. 🚀</div>
+        <button class="btn-submit" onclick="submitWA()">Enviar por WhatsApp</button>
+        <p style="font-size:12px; color:var(--muted); text-align:center; margin-top:8px;">Te abrirá WhatsApp con tu mensaje listo ✓</p>
       </div>
     </div>
   </div>
@@ -405,21 +363,31 @@
 </footer>
 
 <script>
+  const WA_NUMBER = '528119901902';
+
   function switchTab(tab, btn) {
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
     document.querySelectorAll('.plans-group').forEach(g => g.classList.remove('active'));
     document.getElementById('tab-' + tab).classList.add('active');
     btn.classList.add('active');
   }
-  function submitForm() {
+
+  function openWA(plan) {
+    const msg = encodeURIComponent('Hola! Me interesa el plan ' + plan + ' de ULTRAFIBER. ¿Me pueden dar más información? 🚀');
+    window.open('https://wa.me/' + WA_NUMBER + '?text=' + msg, '_blank');
+  }
+
+  function submitWA() {
     const name = document.getElementById('fname').value.trim();
     const phone = document.getElementById('fphone').value.trim();
+    const plan = document.getElementById('fservice').value;
+    const msg = document.getElementById('fmsg').value.trim();
     if (!name || !phone) { alert('Por favor ingresa tu nombre y teléfono.'); return; }
-    document.getElementById('form-success').style.display = 'block';
-    document.getElementById('fname').value = '';
-    document.getElementById('fphone').value = '';
-    document.getElementById('fservice').value = '';
-    document.getElementById('fmsg').value = '';
+    let text = 'Hola! Soy ' + name + ' y me interesa contratar ULTRAFIBER.';
+    if (plan) text += '\n📦 Plan: ' + plan;
+    text += '\n📱 Mi teléfono: ' + phone;
+    if (msg) text += '\n💬 ' + msg;
+    window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text), '_blank');
   }
 </script>
 </body>
